@@ -1,8 +1,9 @@
-export default function ProductCard({props}){
+
+export default function ProductCard({props, onAdd,onDelete}){
     return(
         <>
             <div className="card">
-                <img src={props.image} alt="Laptop" className="product-img"/>
+                <img src={props.image} alt={props.name} className="product-img"/>
 
                 <div className="card-body">
                     <span className="badge">{props.category}</span>
@@ -15,11 +16,11 @@ export default function ProductCard({props}){
                         {props.description}
                     </p>
 
-                    <button className="btn-primary">
+                    <button className="btn-primary" onClick={()=>onAdd(props)}>
                          Ajouter au panier
                     </button>
 
-                    <button className="btn-danger">
+                    <button className="btn-danger" onClick={onDelete}>
                         Supprimer du catalogue
                     </button>
                 </div>

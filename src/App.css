@@ -12,11 +12,18 @@
 
 
 /*Header*/
+header{
+  position: fixed;
+  width: 100%;
+  background-color: white;
+  z-index: 1000;
+}
 nav{
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 15px 30px;
+
 }
 
 nav ul{
@@ -31,7 +38,21 @@ nav ul li a{
   color: black;
 
 }
+.cart{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.cart p{
+  position: relative;
+  top: -17px;
+  right: 26px;
+}
 /*ProductList*/
+
+.product-list{
+  padding-top: 60px;
+}
 .text-productList{
   background-color: #F7F9FB;
   padding: 30px 30px;
@@ -52,16 +73,20 @@ padding: 30px 30px;
   background-color:#F7F9FB ;
 }
 .categoryFilter ul{
+  display: flex;
+  gap: 20px;
   list-style: none;
+}
+.categoryFilter ul li{
   background-color: #00327D;
   padding: 5px 15px;
   border: none;
   border-radius: 10px;
-
 }
 
 .categoryFilter ul li a{
   color: white;
+  cursor: pointer;
 }
 /*Product Card */
 .product-card{
@@ -153,4 +178,8 @@ padding: 30px 30px;
 .btn-danger:hover{
   background:#d62828;
   color:#fff;
+}
+/*Page Cart*/
+.page-cart{
+  padding-top: px;
 }
