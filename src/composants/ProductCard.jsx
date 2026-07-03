@@ -20,7 +20,7 @@ export default function ProductCard({props, onAdd,onDelete}){
                          Ajouter au panier
                     </button>
 
-                    <button className="btn-danger" onClick={onDelete}>
+                    <button className="btn-danger" onClick={()=>onDelete(props.id)}>
                         Supprimer du catalogue
                     </button>
                 </div>

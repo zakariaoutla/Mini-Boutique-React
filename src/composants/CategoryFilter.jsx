@@ -1,8 +1,7 @@
 import ProductCard from "./ProductCard.jsx";
-import {products} from "../assets/Data/products.js"
 import {useState} from "react";
 
-export default function CategoryFilter({onAdd , onDelete}){
+export default function CategoryFilter({products, onAdd , onDelete}){
     const [category, setCategory] = useState("Tous")
 
     const filterCategory = category ==="Tous"? products : products.filter((product)=>product.category=== category);
